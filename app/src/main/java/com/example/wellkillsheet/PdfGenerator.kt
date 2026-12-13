@@ -105,7 +105,7 @@ object PdfGenerator {
         drawTextAt1("%.0f".format(input.wellDepthMD), 1780f, 1540f)
         drawTextAt1("%.0f".format(input.wellDepthTVD), 1780f, 1620f)
 
-        drawTextAt1("%.4f".format(input.pumpOutput), 425f, 1300f)
+        drawTextAt1("%.2f".format(WellKillCalculator.roundDown2(input.pumpOutput)), 425f, 1300f)
         drawTextAt1("%.1f".format(input.pumpPressure), 700f, 1650f)
         drawTextAt1("%.0f".format(input.pumpRate), 280f, 1650f)
 
